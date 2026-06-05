@@ -1,0 +1,33 @@
+body{
+    background-color: black;
+}
+
+div{
+    width: 40px;
+    height: 40px;
+    background-color: greenyellow;
+    border-radius: 50%;
+    animation: zigzag 4s infinite 0.5s alternate;
+}
+
+@keyframes zigzag {
+    0%{
+        transform: translate(0px);
+    }
+
+    25%{
+        transform: translate(97vw, 25vh);
+    }
+
+    50%{
+        transform: translate(0px, 50vh);
+    }
+
+    75%{
+        transform: translate(97vw, 75vh);
+    }
+
+    100%{
+        transform: translate(0px, 97vh);
+    }
+}
